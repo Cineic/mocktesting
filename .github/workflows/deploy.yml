@@ -1,0 +1,3 @@
+git add .
+git commit -m "Push portfolio files to main"
+git push origin main
